@@ -1,0 +1,13 @@
+<header class="cabecera">
+  <div class="contenedor cabecera-interior">
+    <a class="marca" routerLink="/">⛰ {{ titulo }}</a>
+    <nav aria-label="Navegación principal">
+      <a routerLink="/" routerLinkActive="activo" [routerLinkActiveOptions]="{exact:true}">Inicio</a>
+      <a routerLink="/senderos" routerLinkActive="activo">Senderos</a>
+      <a routerLink="/favoritos" routerLinkActive="activo">Favoritos ({{ favoritos.ids().length }})</a>
+      <a routerLink="/login" routerLinkActive="activo">Ingresar</a>
+    </nav>
+  </div>
+</header>
+<main class="contenedor contenido"><router-outlet /></main>
+<footer class="pie"><div class="contenedor">Club de montaña · Rutas para caminar con seguridad</div></footer>
